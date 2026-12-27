@@ -89,17 +89,17 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=minseok-ai&theme=dark&hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=minseok-ai&theme=default&hide_border=true">
-    <img src="https://streak-stats.demolab.com/?user=minseok-ai&theme=default&hide_border=true" alt="GitHub Streak">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=minseoksongg&theme=dark&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=minseoksongg&theme=default&hide_border=true">
+    <img src="https://streak-stats.demolab.com/?user=minseoksongg&theme=default&hide_border=true" alt="GitHub Streak">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://grag.rodriaum.com/graph?username=minseok-ai&theme=github-dark&hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://grag.rodriaum.com/graph?username=minseok-ai&theme=github&hide_border=true">
-    <img src="https://grag.rodriaum.com/graph?username=minseok-ai&theme=github&hide_border=true" alt="Contribution Graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://grag.rodriaum.com/graph?username=minseoksongg&theme=github-dark&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://grag.rodriaum.com/graph?username=minseoksongg&theme=github&hide_border=true">
+    <img src="https://grag.rodriaum.com/graph?username=minseoksongg&theme=github&hide_border=true" alt="Contribution Graph">
   </picture>
 </p>
 
